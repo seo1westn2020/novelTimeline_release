@@ -21,7 +21,7 @@
 | OS | 파일 | 비고 |
 |---|---|---|
 | **Windows 10 / 11** | [novel-timeline_1.0.1_x64-setup.exe](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.1/novel-timeline_1.0.1_x64-setup.exe) | NSIS 인스톨러 |
-| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.0_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_aarch64.dmg) | 디스크 이미지 (Apple Silicon 전용) · v1.0.1 준비 중 |
+| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.1_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.1/novel-timeline_1.0.1_aarch64.dmg) | 디스크 이미지 (Apple Silicon 전용) |
 
 > 📋 v1.0.1의 새 기능·수정: [RELEASE_NOTES_v1.0.1.md](./RELEASE_NOTES_v1.0.1.md) · 이전 버전: [v1.0.0](./RELEASE_NOTES_v1.0.0.md)
 
