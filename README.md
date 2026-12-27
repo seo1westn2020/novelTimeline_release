@@ -20,10 +20,10 @@
 
 | OS | 파일 | 비고 |
 |---|---|---|
-| **Windows 10 / 11** | [novel-timeline_1.0.0_x64-setup.exe](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_x64-setup.exe) | NSIS 인스톨러 |
-| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.0_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_aarch64.dmg) | 디스크 이미지 (Apple Silicon 전용) |
+| **Windows 10 / 11** | [novel-timeline_1.0.1_x64-setup.exe](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.1/novel-timeline_1.0.1_x64-setup.exe) | NSIS 인스톨러 |
+| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.0_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_aarch64.dmg) | 디스크 이미지 (Apple Silicon 전용) · v1.0.1 준비 중 |
 
-> 📋 v1.0.0의 새 기능·수정·알려진 제약: [RELEASE_NOTES_v1.0.0.md](./RELEASE_NOTES_v1.0.0.md)
+> 📋 v1.0.1의 새 기능·수정: [RELEASE_NOTES_v1.0.1.md](./RELEASE_NOTES_v1.0.1.md) · 이전 버전: [v1.0.0](./RELEASE_NOTES_v1.0.0.md)
 
 > 📘 자주 묻는 질문(FAQ): [FAQ.md](./FAQ.md)
 
@@ -83,43 +83,15 @@
 
 ---
 
-## 가격
+## 무료 이용
 
-| 플랜 | 가격 | 내용 |
-|---|---|---|
-| **체험 (Free Trial)** | 무료 | 설치 후 **3개월(90일)** 전 기능 사용. 별도 사용 한도 없음 |
-| **월 구독 (Monthly)** | $10 / 월 | 전 기능 사용, 매월 자동 갱신 |
-| **연 구독 (Annual)** | $80 / 년 | 전 기능 사용, 연 단위 결제 (월 대비 약 33% 할인) |
+novel-timeline은 **v1.0.1부터 완전 무료**입니다.
 
-> 영구 라이선스는 제공하지 않습니다.
+- 체험 기간·구독·라이선스 키가 **없습니다.** 설치하면 모든 기능을 기간 제한 없이 사용하실 수 있습니다.
+- 새 버전 업데이트도 **모든 사용자에게 무료**로 제공됩니다.
+- 읽기 전용 잠금이 없습니다. **v1.0.0에서 체험 만료로 읽기 전용 모드가 되신 분**은 최신 버전을 설치하시면 바로 편집이 가능해집니다 (작성하신 데이터는 그대로 유지됩니다).
 
-> 모든 SKU(월/연 구독)는 결제 후 **14일 이내 무조건 환불**이 가능합니다 ([환불 정책](./legal/refund.md)).
-
-### 체험·구독 만료 후 (읽기 전용 모드)
-
-3개월 체험이 만료되고 유료 구독을 활성화하지 않거나, 구독이 만료·해지된 경우 앱은 **읽기 전용 모드**로 전환됩니다.
-
-| 구분 | 허용 | 차단 |
-|---|---|---|
-| 프로젝트 조회 | ✅ | |
-| JSON · NTZ · TXT 내보내기 | ✅ | |
-| 라이선스 키 입력 · 설정 변경 | ✅ | |
-| 사건/인물/복선/관계 등 편집 | | ❌ |
-| 외부 파일 가져오기 · 새 프로젝트 생성 | | ❌ |
-
-**사용자 데이터 파일은 어떠한 경우에도 훼손되지 않으며**, 내보내기를 통해 언제든 외부 백업이 가능합니다.
-
-결제 및 라이선스 키 발급/검증은 [Lemon Squeezy](https://lemonsqueezy.com) 를 통해 진행됩니다.
-
----
-
-## 라이선스 키 사용 방법
-
-1. 구매 완료 시 이메일로 **라이선스 키**가 전송됩니다.
-2. novel-timeline 실행 → **설정 → 라이선스 키** 입력란에 붙여넣기.
-3. 검증이 완료되면 자동으로 유료 기능(한도 해제 등)이 활성화됩니다.
-
-인터넷 연결이 불안정해도 **30일의 오프라인 유예 기간** 동안 정상 사용 가능합니다.
+> 공식 릴리스를 **수정하지 않은 그대로** 재배포하실 수 있습니다 (소프트웨어 자체의 판매·대여는 금지). 공식 배포처는 [릴리스 페이지](https://github.com/seo1westn2020/novelTimeline_release/releases) 하나뿐이며, 다른 경로에서 받은 파일로 생긴 문제는 책임지지 않습니다. 자세한 조건은 [FAQ](./FAQ.md)와 [LICENSE](./LICENSE) 제4조를 참고해 주세요.
 
 ---
 
@@ -147,7 +119,7 @@ novel-timeline은 1인 인디 프로젝트입니다. **금전 후원뿐 아니�
 | ☕ **Ko-fi** | [ko-fi.com/novelTimeline](https://ko-fi.com/novelTimeline) |
 | 💳 **PayPal** | [paypal.me/novelTimeline](https://paypal.me/novelTimeline) |
 
-체험 기간 동안 도구가 도움이 되셨다면 커피 한 잔으로 응원해 주세요.
+도구가 도움이 되셨다면 커피 한 잔으로 응원해 주세요. novel-timeline은 후원과 응원으로 계속 만들어집니다.
 
 ### 🌍 번역·기능 제안·버그 제보 / Translation, ideas, bug reports
 
@@ -178,12 +150,11 @@ Copyright © 2026 서일선 (novel-timeline). All rights reserved.
 
 ## 법적 문서 / Legal Documents
 
-novel-timeline을 구매·사용하실 때 적용되는 **이용약관 · 환불 정책 · 개인정보 처리방침**입니다.
+novel-timeline을 사용하실 때 적용되는 **이용약관 · 개인정보 처리방침**입니다.
 영문본이 법적 원본이며, 한국어본은 사용자 편의를 위한 번역입니다.
 
 | 문서 / Document | 한국어 | English |
 |---|---|---|
 | 이용약관 / Terms of Service | [legal/terms.md](./legal/terms.md) | [legal/terms.en.md](./legal/terms.en.md) |
-| 환불 정책 / Refund Policy (14-day, all SKUs) | [legal/refund.md](./legal/refund.md) | [legal/refund.en.md](./legal/refund.en.md) |
 | 개인정보 처리방침 / Privacy Policy | [legal/privacy.md](./legal/privacy.md) | [legal/privacy.en.md](./legal/privacy.en.md) |
 | 인덱스 / Index | [legal/README.md](./legal/README.md) | — |

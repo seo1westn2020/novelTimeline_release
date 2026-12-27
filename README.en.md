@@ -22,10 +22,10 @@ The latest build is available on the **[Latest Release](https://github.com/seo1w
 
 | OS | File | Notes |
 |---|---|---|
-| **Windows 10 / 11** | [novel-timeline_1.0.0_x64-setup.exe](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_x64-setup.exe) | NSIS installer |
-| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.0_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_aarch64.dmg) | Disk image (Apple Silicon only) |
+| **Windows 10 / 11** | [novel-timeline_1.0.1_x64-setup.exe](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.1/novel-timeline_1.0.1_x64-setup.exe) | NSIS installer |
+| **macOS 12+ (Apple Silicon)** | [novel-timeline_1.0.0_aarch64.dmg](https://github.com/seo1westn2020/novelTimeline_release/releases/download/v1.0.0/novel-timeline_1.0.0_aarch64.dmg) | Disk image (Apple Silicon only) · v1.0.1 coming soon |
 
-> 📋 What's new in v1.0.0: [RELEASE_NOTES_v1.0.0.en.md](./RELEASE_NOTES_v1.0.0.en.md)
+> 📋 What's new in v1.0.1: [RELEASE_NOTES_v1.0.1.en.md](./RELEASE_NOTES_v1.0.1.en.md) · Previous: [v1.0.0](./RELEASE_NOTES_v1.0.0.en.md)
 
 > 📘 Frequently Asked Questions (FAQ): [FAQ.en.md](./FAQ.en.md)
 
@@ -85,44 +85,15 @@ When you see `"App is damaged and can't be opened"` or `"unidentified developer"
 
 ---
 
-## Pricing
+## Free to use
 
-| Tier | Price | Notes |
-|---|---|---|
-| **Free Trial** | Free | **90 days (3 months)** of full-feature use after installation. No usage limits |
-| **Monthly** | $10 / month | Full features, auto-renews monthly |
-| **Annual** | $80 / year | Full features, yearly billing (~33% discount vs. monthly) |
+novel-timeline is **completely free starting with v1.0.1**.
 
-> No perpetual license is offered.
+- There is **no trial period, no subscription, and no license key.** Install it and every feature is yours, with no time limit.
+- New version updates are **free for everyone**.
+- There is no read-only lock. **If your v1.0.0 install switched to Read-only mode after the trial**, install the latest version and editing is available again right away (your data stays exactly as it was).
 
-> All SKUs (monthly/annual) are eligible for an unconditional refund within 14 days of purchase ([Refund Policy](./legal/refund.en.md)).
-
-### Read-only mode after trial or subscription expiry
-
-If the 3-month trial expires without an active paid subscription, or an active subscription expires or is cancelled, the app enters **Read-only mode**.
-
-| Action | Allowed | Blocked |
-|---|---|---|
-| View existing projects | ✅ | |
-| Export JSON · NTZ · TXT | ✅ | |
-| Enter license key · change settings | ✅ | |
-| Edit events/characters/foreshadowings/relationships, etc. | | ❌ |
-| Import external files · create new projects | | ❌ |
-
-**User data files are never damaged or destroyed**, and can always be exported for external backup.
-
-Payment and license-key issuance/validation are handled by [Lemon Squeezy](https://lemonsqueezy.com).
-
----
-
-## Using your license key
-
-1. Upon purchase, a **license key** will be sent to your email.
-2. Launch novel-timeline → **Settings → License Key** and paste the key.
-3. Once validated, paid features will be activated automatically.
-
-Even if your internet connection is unstable, the app will continue
-to function normally during a **30-day offline grace period**.
+> You may redistribute official releases **unmodified** (selling or renting the software itself is not allowed). The [release page](https://github.com/seo1westn2020/novelTimeline_release/releases) is the only official source; we are not responsible for problems caused by files obtained elsewhere. See the [FAQ](./FAQ.en.md) and Section 4 of the [EULA](./LICENSE.en) for details.
 
 ---
 
@@ -150,7 +121,7 @@ novel-timeline is a solo indie project. Heartfelt thanks to **everyone helping s
 | ☕ **Ko-fi** | [ko-fi.com/novelTimeline](https://ko-fi.com/novelTimeline) |
 | 💳 **PayPal** | [paypal.me/novelTimeline](https://paypal.me/novelTimeline) |
 
-If novel-timeline helps you during the trial, a coffee goes a long way.
+If novel-timeline helps you, a coffee goes a long way. The project keeps going on support and encouragement.
 
 ### 🌍 Translation, feature ideas, bug reports
 
@@ -182,13 +153,12 @@ Copyright © 2026 Seo Il-seon (novel-timeline). All rights reserved.
 
 ## Legal Documents
 
-Terms of Service, Refund Policy, and Privacy Policy that apply when you
-purchase or use novel-timeline. English texts are legally binding;
+Terms of Service and Privacy Policy that apply when you use
+novel-timeline. English texts are legally binding;
 Korean versions are reference translations.
 
 | Document | 한국어 | English |
 |---|---|---|
 | Terms of Service | [legal/terms.md](./legal/terms.md) | [legal/terms.en.md](./legal/terms.en.md) |
-| Refund Policy (14-day, all SKUs) | [legal/refund.md](./legal/refund.md) | [legal/refund.en.md](./legal/refund.en.md) |
 | Privacy Policy | [legal/privacy.md](./legal/privacy.md) | [legal/privacy.en.md](./legal/privacy.en.md) |
 | Index | [legal/README.md](./legal/README.md) | — |

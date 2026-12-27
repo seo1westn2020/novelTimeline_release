@@ -6,53 +6,40 @@ If you're new to novel-timeline or hit something puzzling, check this page first
 
 ---
 
-## License & Billing
+## Free to use
 
-### Q. How long is the free trial?
+### Q. Is it really free? Is there a trial period?
 
-You get **90 days (3 months)** of full-feature use after installation. After day 90, the app switches to **Read-only mode**, but **all the data you've created is preserved** and you can still export it (JSON / NTZ / TXT).
+Yes — **novel-timeline is completely free starting with v1.0.1**. There is no trial period, no subscription, and no license key. Every feature and every future update is free, with no time limit.
 
-### Q. How much does a subscription cost?
+### Q. I'm on v1.0.0 and the app switched to Read-only mode. (trial expired / "system clock anomaly detected")
 
-- **Monthly**: $10 / month
-- **Annual**: $80 / year (about **33% cheaper** than monthly)
+Your v1.0.0 install entered Read-only mode because the trial expired or the clock check fired. **Install the latest version** from the [Latest Release](https://github.com/seo1westn2020/novelTimeline_release/releases/latest) page and editing is available again right away. The latest version has no trial period, no Read-only mode, and no clock check.
 
-The annual plan is the best value. There is no perpetual license — the subscription model funds ongoing updates and license-validation infrastructure, and every new feature or patch is automatically included while your subscription is active.
+Your data was **never damaged** while in Read-only mode — pick up right where you left off after updating.
 
-### Q. What's the refund policy?
+### Q. Can I redistribute it on another site or community?
 
-We offer **unconditional refunds within 14 days of purchase**, no questions asked (applies to both monthly and annual). Use the refund link in your purchase receipt email or the [Lemon Squeezy refund policy](https://www.lemonsqueezy.com/legal/refund-policy), or just email **askNovelTimeline@gmail.com** and we'll handle it.
+Yes, as long as you follow these conditions:
 
-### Q. Where do I get my license key after purchase?
+- Upload the files from the [official releases](https://github.com/seo1westn2020/novelTimeline_release/releases) **exactly as they are, unmodified**. Bundling other software (especially malware) also counts as modification and is prohibited.
+- **Don't sell or rent the software itself.** Ad-supported download sites or membership-based community archives are fine, as long as no price is put on the software itself.
+- Keep the copyright notices and the EULA intact, and don't present your copy as an official distribution channel or as endorsed by the developer.
+- Linking to the official release page as the source is appreciated.
 
-A license key is automatically emailed to the address you used at checkout (subject: `Your novel-timeline license key`). If you don't see it, please check your **spam folder** as well.
+> ⚠️ The **official release page above is the only official source.** The developer cannot be responsible for problems (tampering, malware, etc.) caused by files obtained elsewhere, so please download from the official release page whenever possible.
 
-Paste the key into **App → Settings → License** and it activates as soon as it validates. Even if your internet drops temporarily, the app keeps working during a **30-day offline grace period**.
+See Sections 4 and 5 of the [EULA](./LICENSE.en) for the full conditions.
+
+### Q. How can I support development?
+
+You can chip in via Ko-fi or PayPal in the [Supporters section of the README](./README.en.md#supporters). Translation fixes, feature ideas, and bug reports help a lot too.
 
 ---
 
 ## Troubleshooting
 
-### Q. I got a "system clock anomaly detected" notice and the app went into Read-only mode.
-
-This means your PC's system clock has rolled **backwards** compared to a previously recorded timestamp. Common causes:
-
-- **Dead motherboard clock battery (CMOS)** — the clock resets to e.g. 2010 on every boot
-- **NTP sync failure** — your time server briefly couldn't be reached
-- **Time zone changes** — international travel, manual setting changes
-- **Laptop wake-from-sleep** — clock drift while suspended
-
-**How to fix it**:
-
-1. Set your OS clock correctly.
-   - **Windows**: Right-click the taskbar clock → "Adjust date/time" → turn ON "Set time automatically" → click "Sync now"
-   - **macOS**: System Settings → General → Date & Time → turn ON "Set date and time automatically"
-2. Open **App → Settings → License**.
-3. Click **🕐 Fix clock-sync issue**. Read-only mode lifts immediately.
-
-> This check exists to prevent trial-extension abuse. Genuine users can clear it instantly with the steps above. **Paid subscribers are not subject to this check** — server-side validation handles it for them.
-
-### Q. External links (purchase / support / help) don't open in my browser.
+### Q. External links (support / help) don't open in my browser.
 
 **v1.0.0 (the official release)** opens external links correctly. If yours doesn't, you're probably on beta 0.0.13 or earlier — please update to v1.0.0 from the [Latest Release](https://github.com/seo1westn2020/novelTimeline_release/releases/latest) page. Earlier beta builds had a Windows WebView2 security issue that blocked external browser launches.
 
@@ -102,4 +89,4 @@ Yes. Switch any time via **Settings → Language**. UI labels and AI outputs (co
 
 ---
 
-**Last updated**: 2026-05-08
+**Last updated**: 2026-12-18

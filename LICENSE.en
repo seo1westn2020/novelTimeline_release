@@ -1,7 +1,7 @@
 > **Controlling version**: This English text is the official, controlling version of the EULA. The Korean translation in `LICENSE` is provided for reference only; in any conflict, this English text prevails.
 
 novel-timeline — End User License Agreement (EULA)
-Last updated: 2026-05-08
+Last updated: 2026-12-18
 
 This End User License Agreement ("EULA") governs the use of the software
 novel-timeline ("Software") provided by the individual developer
@@ -13,48 +13,55 @@ Seo Il-seon ("Developer"). By installing or running the Software, you
    to install and run the Software for personal or business use, subject
    to compliance with this EULA.
 
-2. License Tiers
-   - Free Trial: Free use of **all features** for ninety (90) days from
-     the date of initial installation. No usage limits are applied during
-     the trial. Trial eligibility is evaluated locally from the User's
-     configuration file (`installDate`); no server registration or account
-     sign-up is required.
-   - Monthly Subscription: Monthly billing via Lemon Squeezy; full
-     functionality during the paid period.
-   - Annual Subscription: Annual billing via Lemon Squeezy; full
-     functionality during the paid period.
-   - (No perpetual license is offered.)
+2. Free of Charge
+   Starting with v1.0.1, the Software is provided **free of charge**.
+   There is no trial period, no subscription, and no license key; all
+   features may be used with no time limit. No server registration or
+   account sign-up is required.
 
-3. Behavior after trial or subscription expiry (Read-only mode)
-   If the 90-day trial expires without an active paid subscription, OR an
-   active subscription expires or is cancelled, the Software enters
-   **Read-only mode**.
-   - Permitted: Viewing existing projects; exporting in JSON/NTZ/TXT and
-     other supported formats; entering a license key; changing theme,
-     language, and other settings.
-   - Blocked: Adding, modifying, or deleting events, characters,
-     foreshadowings, relationships, collections, or factions; importing
-     external files; creating new projects.
-   - User data files are never altered or destroyed, and can always be
-     exported for external backup.
+3. Read-only Mode in Earlier Versions
+   Versions v1.0.0 and earlier included a Read-only mode that activated
+   after the trial expired. Installing the latest version removes this
+   restriction. User data files are never altered or destroyed.
 
-4. Payment and License Keys
-   Payment processing and license-key issuance/validation are performed
-   through Lemon Squeezy (https://lemonsqueezy.com). Payment methods,
-   tax handling, and refund procedures are governed by Lemon Squeezy's
-   terms of service.
+4. Redistribution
+   The User may redistribute the Software, provided that all of the
+   following conditions are met:
+   (a) The Software is redistributed only in the unmodified form of an
+       official release published by the Developer. Bundling the Software
+       with malware or any other software or code is a form of
+       modification;
+   (b) All copyright notices and this EULA are retained;
+   (c) The redistribution does not state or imply that it is an official
+       release channel of the Developer or is endorsed by the Developer;
+       and
+   (d) The Software itself (including its installer files) is not sold
+       or rented. Redistribution that does not put a price on the
+       Software itself, such as through ad-supported download sites or
+       membership-based community archives, is not considered a sale.
+   Identifying the official release page as the source is recommended.
+   Each recipient's use of the Software is governed by this EULA.
+
+   The official release page of the Software is:
+   https://github.com/seo1westn2020/novelTimeline_release/releases
+   The Developer does not verify or guarantee files obtained from any
+   other source, and is not liable for any damage or loss arising from
+   such files, including damage caused by modification, tampering, or
+   bundled software, or by the acts of the third party that distributed
+   them.
 
 5. Restrictions
    The User shall NOT:
    (a) Reverse engineer, decompile, disassemble, or attempt to extract
        the source code of the Software;
-   (b) Redistribute, sell, rent, lease, or sublicense the Software in
-       whole or in part;
-   (c) Share, forge, or tamper with license keys in an unauthorized
-       manner;
-   (d) Use circumvention techniques to renew the trial or obtain access
-       to paid features;
-   (e) Use the Software for any purpose that violates applicable laws.
+   (b) Distribute a modified or altered build of the Software, including
+       a build bundled with malware or other harmful code; sell or rent
+       the Software itself (including its installer files), other than
+       redistribution that Section 4(d) does not consider a sale; or
+       distribute the Software in a
+       manner that misleads others into believing it is an official
+       release or is endorsed by the Developer;
+   (c) Use the Software for any purpose that violates applicable laws.
 
 6. Ownership of User Content
    All content created or entered by the User through the Software —
@@ -62,18 +69,12 @@ Seo Il-seon ("Developer"). By installing or running the Software, you
    and collection items — belongs to the User. The Developer claims no
    rights over such User content.
 
-7. Refunds
-   Refunds for paid subscriptions may be requested within fourteen (14)
-   days of the date of payment, as further described in the Refund Policy
-   at `legal/refund.en.md`. No payment occurs during the trial period,
-   so the trial itself is not subject to refund.
-
-8. Updates and Support
+7. Updates and Support
    The Developer may provide updates to the Software but is under no
    obligation to do so. Updates are not forcibly applied; only
    recommendation notices will be displayed.
 
-9. Warranty Disclaimer
+8. Warranty Disclaimer
    THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES
    OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
    IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
@@ -81,24 +82,29 @@ Seo Il-seon ("Developer"). By installing or running the Software, you
    ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT
    OF OR RELATING TO THE USE OR INABILITY TO USE THE SOFTWARE.
 
-10. Limitation of Liability
+9. Limitation of Liability
     To the maximum extent permitted by law, the Developer's total
     liability under or in connection with this EULA shall not exceed the
     license fees actually paid by the relevant User during the twelve (12)
     months immediately preceding the event giving rise to the liability.
+    Nothing in Section 8 or this Section 9 excludes or limits the
+    Developer's liability for damage caused by the Developer's own willful
+    misconduct or gross negligence. Damage arising from files obtained
+    outside the official release page (Section 4) is not caused by an act
+    of the Developer.
 
-11. Governing Law and Jurisdiction
+10. Governing Law and Jurisdiction
     This EULA shall be governed by and construed in accordance with the
     laws of the Republic of Korea. Any dispute arising out of or in
     connection with this EULA shall be submitted to the exclusive
     jurisdiction of the Seoul Central District Court as the court of
     first instance.
 
-12. Amendments
+11. Amendments
     The Developer may amend this EULA with reasonable prior notice. Any
     amendment becomes effective when committed to this repository.
 
-13. Contact
+12. Contact
     Inquiries: askNovelTimeline@gmail.com
     Distribution repository: https://github.com/seo1westn2020/novelTimeline_release
 

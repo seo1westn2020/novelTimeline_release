@@ -2,9 +2,9 @@
 
 **Product**: novel-timeline
 **Provider**: Seo Ilseon ("Provider")
-**Effective date**: 2026-04-21
+**Effective date**: 2026-12-18
 
-By installing, purchasing, or using novel-timeline, you ("User") agree to be bound by these Terms of Service. If you do not agree, do not install, purchase, or use the product.
+By installing or using novel-timeline, you ("User") agree to be bound by these Terms of Service. If you do not agree, do not install or use the product.
 
 > **Controlling version**: In case of any discrepancy between this English text and the Korean translation ([terms.md](./terms.md)), **this English text prevails**.
 
@@ -18,43 +18,34 @@ novel-timeline is a desktop application for novelists that organizes characters,
 - Bundled components such as the built-in MCP server
 - Official documentation and the GitHub Releases page
 
-## 2. License and trial period
+## 2. License
 
-### 2.1 Free trial (3 months)
-- Every installation includes a **90-day full-feature free trial** starting from the first launch.
-- Trial eligibility is evaluated locally using the app's internal settings file (`installDate`). No server call or account registration is required.
-- The trial may restart on OS reinstallation, a virtual machine, or a new device. The Provider does not actively attempt to prevent these cases.
+### 2.1 Free of charge
+- **Starting with v1.0.1, novel-timeline is provided free of charge.** There is no trial period, no subscription, and no license key; every feature may be used with no time limit.
+- No account registration or server authentication is required.
 
-### 2.2 Paid license types
-To continue full use after the trial ends, the product is sold under one of the following two subscription licenses:
-
-| SKU | Description |
-|---|---|
-| Monthly Subscription | One-month use from the billing date; auto-renews each cycle. |
-| Annual Subscription | One-year use from the billing date; auto-renews each cycle. |
-
-Prices follow the latest amount displayed on the Lemon Squeezy product page or the in-app settings screen.
-
-### 2.3 Scope of the license
+### 2.2 Scope of the license
 - The license is **non-exclusive and non-transferable**.
-- One individual User may install and use the product on devices they personally own or control. There is no hard device-count cap, but **sharing a single license key across multiple identifiable persons** (public sharing, resale, rental) is prohibited.
+- The User may use the product on devices they personally own or control. There is no device-count cap.
 
-### 2.4 Read-only mode after trial or subscription expiry
-- If the 3-month trial expires without an active paid license, OR an active subscription expires or is cancelled, the app enters **Read-only mode**.
-- In Read-only mode, the following actions are **permitted**:
-  - Viewing existing projects
-  - Exporting in all supported formats (JSON, NTZ, TXT, etc.)
-  - Entering a license key, changing theme/language and other settings
-- The following actions are **blocked**:
-  - Adding, modifying, or deleting events, characters, foreshadowing, relationships, collections, or factions
-  - Importing external files or creating new projects
-- **User data is never altered or destroyed.** JSON and NTZ files can always be exported for external backup.
+### 2.3 Redistribution
+- The User may redistribute the product only in the **unmodified form of an official release** published by the Provider, with all copyright notices and the EULA retained, and without presenting it as an official release channel or as endorsed by the Provider. Bundling the product with malware or any other software or code counts as modification.
+- **Selling or renting the product itself (including its installer files) is not permitted.** Redistribution that does not put a price on the product itself, such as through ad-supported download sites or membership-based community archives, is not considered a sale.
+- The **official release page** is https://github.com/seo1westn2020/novelTimeline_release/releases. Identifying it as the source is recommended.
+- The Provider does not verify or guarantee files obtained from any other source, and is **not liable for any damage or loss arising from such files** (including modification, tampering, bundled software, or acts of the third-party distributor).
+- Detailed conditions follow Section 4 of the EULA ([LICENSE.en](../LICENSE.en)).
+
+### 2.4 Read-only mode in earlier versions
+- Versions v1.0.0 and earlier included a Read-only mode that activated after the trial expired. Installing the latest version removes this restriction.
+- **User data is never altered or destroyed.**
 
 ### 2.5 Prohibited uses
 The User agrees NOT to:
 
 - Reverse-engineer, decompile, or disassemble the product.
-- Sell, lease, or redistribute the license key; share it with third parties.
+- Distribute a modified or altered build of the product, including a build bundled with malware or other harmful code.
+- Sell or rent the product itself (including its installer files), other than redistribution that Section 2.3 does not consider a sale.
+- Distribute the product in a manner that misleads others into believing it is an official release or is endorsed by the Provider.
 - Use the product to create or distribute **illegal content**, including but not limited to child sexual abuse material, incitement to terrorism, or defamation of specific individuals through knowingly false statements.
 - Incorporate the product into a **competing commercial product** offered for sale.
 
@@ -70,17 +61,16 @@ All intellectual property rights in the product — source code, design, brand, 
 ## 4. Updates
 
 - The Provider may issue updates for feature improvements, bug fixes, and security patches.
-- **Subscription licenses** receive all major and minor updates free of charge during the active subscription.
-- Users in the trial period also receive free updates released within the trial.
+- All Users receive **all major and minor updates free of charge**.
 - Users are not obligated to install updates, but the Provider makes no warranty regarding compatibility or security of older versions.
 
 ## 5. Termination
 
 ### 5.1 Termination by the User
-- Subscription Users may cancel at any time via the Lemon Squeezy billing page or the link in a receipt email. Access continues until the end of the already-paid period, after which the app enters Read-only mode. Refund eligibility is governed by the [Refund Policy](./refund.en.md).
+- The User may stop using and delete the product at any time.
 
 ### 5.2 Termination by the Provider
-The Provider may terminate the license after prior notice if the User materially breaches these Terms (Section 2.5, Section 3, etc.). Upon termination, the license key is deactivated. If termination is due to the User's serious fault, no refund may be issued.
+The Provider may terminate the User's rights under these Terms after prior notice if the User materially breaches these Terms (Section 2.5, Section 3, etc.).
 
 ## 6. Disclaimer and limitation of liability
 
@@ -88,6 +78,7 @@ The Provider may terminate the license after prior notice if the User materially
 - The Provider makes **no express or implied warranties** — including warranties of merchantability, fitness for a particular purpose, or non-infringement.
 - The Provider shall not be liable for data loss, work delays, or any indirect, incidental, special, or consequential damages arising from use of the product. The User is responsible for backing up their own manuscripts and data.
 - To the maximum extent permitted by applicable law, the Provider's total cumulative liability shall not exceed the **amount actually paid by the User in the preceding twelve (12) months**.
+- Nothing in this Section excludes or limits the Provider's liability for damage caused by the Provider's own **willful misconduct or gross negligence**. Damage arising from files obtained outside the official release page (Section 2.3) is not caused by an act of the Provider.
 
 ## 7. Governing law and dispute resolution
 
@@ -98,15 +89,15 @@ The Provider may terminate the license after prior notice if the User materially
 
 - The Provider may amend these Terms due to legal changes, product changes, or other reasonable needs.
 - Changes will be announced via the **GitHub Releases page** and the application's **Settings → About** section.
-- A User who does not agree with the changes may cancel the subscription or discontinue use. Continued use after the announcement constitutes acceptance of the amended Terms.
+- A User who does not agree with the changes may discontinue use. Continued use after the announcement constitutes acceptance of the amended Terms.
 
 ## 9. Contact
 
 - Email: `askNovelTimeline@gmail.com`
 - GitHub: https://github.com/seo1westn2020/novelTimeline_release
 
-Product inquiries, bug reports, and refund requests should be submitted through the channels above.
+Product inquiries and bug reports should be submitted through the channels above.
 
 ---
 
-*Last updated: 2026-04-21*
+*Last updated: 2026-12-18*
